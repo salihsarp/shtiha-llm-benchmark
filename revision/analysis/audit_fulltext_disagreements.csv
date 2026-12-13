@@ -1,0 +1,10 @@
+qid,family,sub,key,n_wrong,ans_gemma4,ans_qwen3.6,ans_gpt-oss,cite
+Q040,SAG,high_tic,D,2,D,B,B,Madde 15(6); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q053,SAG,high_am,D,3,B,B,B,Madde 15(6); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q094,YAS,mcq_high_am,D,2,D,A,A,Madde 17(3); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q103,M0K,tescil_ai,A,2,A,B,B,Madde 7(5)
+Q114,YAS,yn_high_am,B,2,B,A,A,Madde 17(3); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q265,SAG,high_am,D,2,D,B,B,Madde 15(6); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q305,SAG,high_tic,D,2,D,B,B,Madde 15(6); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q321,LIS,high_am,D,2,C,B,D,120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))
+Q361,YAS,mcq_high_am,D,2,D,A,A,Madde 17(3); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))

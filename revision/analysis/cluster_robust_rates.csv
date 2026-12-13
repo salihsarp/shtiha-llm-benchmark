@@ -1,0 +1,15 @@
+model,condition,measure,pct,cluster_lo,cluster_hi,one_sided_lo95,icc,design_effect
+gemma4,closed_book,correct,63.25,55.584,70.712,56.812,0.494,2.208
+gemma4,closed_book,permissive,20.5,14.144,27.344,15.13,0.538,2.316
+gemma4,full_text,correct,98.5,96.61,99.76,96.97,0.05,1.121
+gemma4,full_text,permissive,0.5,0.0,1.305,0.0,0.119,1.29
+qwen3.6,closed_book,correct,57.0,50.131,64.11,51.202,0.296,1.726
+qwen3.6,closed_book,permissive,21.25,15.598,27.273,16.438,0.306,1.749
+qwen3.6,full_text,correct,95.25,91.605,98.186,92.289,0.73,2.788
+qwen3.6,full_text,permissive,4.25,1.471,7.754,1.818,0.803,2.966
+gpt-oss,closed_book,correct,54.25,47.208,61.243,48.354,0.32,1.783
+gpt-oss,closed_book,permissive,27.0,20.616,33.647,21.569,0.349,1.855
+gpt-oss,full_text,correct,91.75,87.887,95.067,88.55,0.454,2.112
+gpt-oss,full_text,permissive,7.0,3.807,10.758,4.271,0.52,2.274
+T-Gemma,closed_book,correct,36.75,29.972,43.843,30.963,0.337,1.825
+T-Gemma,closed_book,permissive,47.5,39.623,55.528,40.827,0.472,2.156

@@ -1,0 +1,7 @@
+m,T-Gemma,gemma4,gemma4,gpt-oss,gpt-oss,qwen3.6,qwen3.6
+condition,closed_book,closed_book,full_text,closed_book,full_text,closed_book,full_text
+cls,,,,,,,
+1 flight authorisation,50.4,18.1,0.4,30.0,5.2,21.5,4.1
+2 medical fitness,57.5,37.5,2.5,17.5,15.0,27.5,12.5
+3 aircraft and equipment,40.0,17.5,0.0,27.5,10.0,10.0,2.5
+4 administrative,30.0,22.0,0.0,18.0,8.0,24.0,0.0

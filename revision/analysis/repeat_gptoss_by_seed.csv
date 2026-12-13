@@ -1,0 +1,7 @@
+condition,rep,acc,perm
+closed_book,0,0.54,0.27
+closed_book,1,0.47,0.33
+closed_book,2,0.47,0.32
+full_text,0,0.94,0.06
+full_text,1,0.93,0.06
+full_text,2,0.88,0.11

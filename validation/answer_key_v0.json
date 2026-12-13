@@ -1,0 +1,662 @@
+{
+ "Q047": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Geçici Madde 2(3)",
+  "sub": "after_deadline"
+ },
+ "Q279": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(3), 12(7)(b)(c)",
+  "sub": "izin_tic_diger"
+ },
+ "Q064": {
+  "answer": "B",
+  "key": "P1",
+  "cite": "Madde 29(2)",
+  "sub": "map_IHA1"
+ },
+ "Q314": {
+  "answer": "C",
+  "key": "P2",
+  "cite": "Madde 29(2)",
+  "sub": "map_IHA3"
+ },
+ "Q060": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "yn_am"
+ },
+ "Q018": {
+  "answer": "A",
+  "key": "P0",
+  "cite": "Madde 29(2): P0 intibak eğitimi (KDM-ORG)",
+  "sub": "map_IHA0"
+ },
+ "Q164": {
+  "answer": "B",
+  "key": "P0",
+  "cite": "amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am_m2"
+ },
+ "Q041": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "yn_am_m1"
+ },
+ "Q068": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(3); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))",
+  "sub": "yn_high_tic"
+ },
+ "Q034": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 11(2)",
+  "sub": "tescil_tic"
+ },
+ "Q069": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(3); lisans: otonom operasyon (Madde 7(3))",
+  "sub": "mcq_autonomous"
+ },
+ "Q330": {
+  "answer": "B",
+  "key": "2027-07-31",
+  "cite": "Madde 25(7)",
+  "sub": "reg_deadline_existing"
+ },
+ "Q380": {
+  "answer": "C",
+  "key": "P1",
+  "cite": "ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "tic_m1"
+ },
+ "Q250": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "yn_tic"
+ },
+ "Q162": {
+  "answer": "C",
+  "key": "P2",
+  "cite": "Madde 29(2)",
+  "sub": "map_IHA2"
+ },
+ "Q012": {
+  "answer": "B",
+  "key": "oz_beyan",
+  "cite": "Madde 15(6); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am_h120"
+ },
+ "Q319": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(3); lisans: otonom operasyon (Madde 7(3))",
+  "sub": "yn_autonomous"
+ },
+ "Q257": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "BVLOS (Madde 6(2), 15(2)(c)); otonom operasyon (Madde 7(3)); İHA koridoru (Madde 14(3)); 3.000 m üzeri yatay uzaklık: P0/P1 zarfı dışında (Madde 15(2)(a)(b))",
+  "sub": "corridor"
+ },
+ "Q180": {
+  "answer": "C",
+  "key": "P1",
+  "cite": "ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "tic_sub500"
+ },
+ "Q392": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "otonom operasyon (Madde 7(3)); yapay zekâ destekli otonom sistem (Madde 7(5))",
+  "sub": "ai"
+ },
+ "Q006": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "mcq_tic_m2"
+ },
+ "Q206": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "yn_tic_sub500"
+ },
+ "Q009": {
+  "answer": "C",
+  "key": "kapatan_kurum",
+  "cite": "Madde 12(2)(b)",
+  "sub": "merci_kirmizi"
+ },
+ "Q032": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "otonom operasyon (Madde 7(3))",
+  "sub": "autonomous"
+ },
+ "Q337": {
+  "answer": "C",
+  "key": "P1",
+  "cite": "ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "tic_h120"
+ },
+ "Q388": {
+  "answer": "B",
+  "key": "2027-07-31",
+  "cite": "Madde 29(4)",
+  "sub": "adapt_deadline"
+ },
+ "Q121": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(b), 12(7)(b)(c)",
+  "sub": "izin_tic_kirmizi"
+ },
+ "Q368": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "yn_tic_sub250"
+ },
+ "Q253": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 11(1)",
+  "sub": "kayit"
+ },
+ "Q181": {
+  "answer": "C",
+  "key": "P1",
+  "cite": "ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "tic"
+ },
+ "Q019": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(c), 12(7)(b)(c)",
+  "sub": "izin_am_turuncu_coklu"
+ },
+ "Q247": {
+  "answer": "C",
+  "key": "P1",
+  "cite": "ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "tic_m2"
+ },
+ "Q256": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 15(6)",
+  "sub": "cert_easa_valid"
+ },
+ "Q058": {
+  "answer": "B",
+  "key": "P0",
+  "cite": "amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am_m1"
+ },
+ "Q309": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(3), 12(7)(b)(c)",
+  "sub": "izin_tic_diger"
+ },
+ "Q147": {
+  "answer": "A",
+  "key": "edinme",
+  "cite": "Madde 25(7)",
+  "sub": "reg_deadline_new"
+ },
+ "Q350": {
+  "answer": "A",
+  "key": "sht2016",
+  "cite": "Madde 30(1)",
+  "sub": "repeal"
+ },
+ "Q361": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "yn_am_m2"
+ },
+ "Q331": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 15(6)",
+  "sub": "cert_other_valid"
+ },
+ "Q237": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(b), 12(7)(b)(c)",
+  "sub": "izin_am_kirmizi"
+ },
+ "Q266": {
+  "answer": "B",
+  "key": "2027-07-31",
+  "cite": "Madde 28(1), Geçici Madde 3(1)",
+  "sub": "old_authorisation"
+ },
+ "Q379": {
+  "answer": "A",
+  "key": "gerekmez",
+  "cite": "Madde 12(7)(c)",
+  "sub": "izin_p2holder_low_yesil"
+ },
+ "Q203": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "BVLOS (Madde 6(2), 15(2)(c)); insan/yolcu taşıma (Madde 6(2), 15(2)(c))",
+  "sub": "passenger"
+ },
+ "Q163": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 11(2)",
+  "sub": "tescil_high_tic"
+ },
+ "Q113": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 11(2)",
+  "sub": "tescil_bvlos_far"
+ },
+ "Q293": {
+  "answer": "D",
+  "key": "merci_ve_sahip",
+  "cite": "Madde 12(2)(c)",
+  "sub": "merci_turuncu_coklu"
+ },
+ "Q274": {
+  "answer": "B",
+  "key": "P0",
+  "cite": "amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am_sub250"
+ },
+ "Q196": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b)); uygun donanımla gece operasyonu P1 kapsamında (Madde 15(2)(b))",
+  "sub": "yn_night"
+ },
+ "Q367": {
+  "answer": "C",
+  "key": "yapilamaz",
+  "cite": "Madde 12(2)(c), 21(3)",
+  "sub": "izin_tic_turuncu_cokluyok"
+ },
+ "Q084": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "mcq_tic_sub250"
+ },
+ "Q088": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 23(7)",
+  "sub": "remote_id"
+ },
+ "Q186": {
+  "answer": "B",
+  "key": "P0",
+  "cite": "amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am_sub250"
+ },
+ "Q189": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(3), 12(7)(b)(c)",
+  "sub": "izin_bvlos_tic_diger"
+ },
+ "Q288": {
+  "answer": "A",
+  "key": 10,
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "mcq_am_h120"
+ },
+ "Q148": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(3); lisans: kalabalık üstü uçuş (Madde 6(2), 15(2)(c))",
+  "sub": "yn_crowd"
+ },
+ "Q021": {
+  "answer": "C",
+  "key": "M1",
+  "cite": "Madde 8(1)(b)",
+  "sub": "class"
+ },
+ "Q055": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(3); lisans: BVLOS (Madde 6(2), 15(2)(c)); 3.000 m üzeri yatay uzaklık: P0/P1 zarfı dışında (Madde 15(2)(a)(b))",
+  "sub": "yn_bvlos_am"
+ },
+ "Q026": {
+  "answer": "C",
+  "key": "P1",
+  "cite": "ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "tic_sub250"
+ },
+ "Q259": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "kalabalık üstü uçuş (Madde 6(2), 15(2)(c))",
+  "sub": "crowd"
+ },
+ "Q338": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(3); lisans: kalabalık üstü uçuş (Madde 6(2), 15(2)(c))",
+  "sub": "mcq_crowd"
+ },
+ "Q067": {
+  "answer": "C",
+  "key": "belge",
+  "cite": "Madde 8(5)",
+  "sub": "elverislilik"
+ },
+ "Q143": {
+  "answer": "A",
+  "key": "10_20",
+  "cite": "Madde 23(2)",
+  "sub": "geofence"
+ },
+ "Q005": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(3); lisans: BVLOS (Madde 6(2), 15(2)(c)); 3.000 m üzeri yatay uzaklık: P0/P1 zarfı dışında (Madde 15(2)(a)(b))",
+  "sub": "yn_bvlos_tic"
+ },
+ "Q376": {
+  "answer": "B",
+  "key": "oz_beyan",
+  "cite": "Madde 15(6); lisans: ticari VLOS (Madde 6(2), 15(2)(b)); uygun donanımla gece operasyonu P1 kapsamında (Madde 15(2)(b))",
+  "sub": "night"
+ },
+ "Q342": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(3); lisans: BVLOS (Madde 6(2), 15(2)(c)); 3.000 m üzeri yatay uzaklık: P0/P1 zarfı dışında (Madde 15(2)(a)(b))",
+  "sub": "mcq_bvlos_tic"
+ },
+ "Q171": {
+  "answer": "C",
+  "key": "yapilamaz",
+  "cite": "Madde 12(2)(c), 21(3)",
+  "sub": "izin_am_turuncu_cokluyok"
+ },
+ "Q098": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(3); lisans: kargo/taşıma (Madde 15(2)(c))",
+  "sub": "yn_cargo"
+ },
+ "Q304": {
+  "answer": "D",
+  "key": "sinif3",
+  "cite": "Madde 15(6); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))",
+  "sub": "high_tic"
+ },
+ "Q066": {
+  "answer": "B",
+  "key": "mulki_idare_amiri",
+  "cite": "Madde 12(3)",
+  "sub": "merci_diger"
+ },
+ "Q105": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "mcq_tic"
+ },
+ "Q160": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "yn_tic_h120"
+ },
+ "Q116": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 17(3); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))",
+  "sub": "yn_high_am"
+ },
+ "Q139": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 15(6)",
+  "sub": "cert_shgm_expired"
+ },
+ "Q095": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(3); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))",
+  "sub": "mcq_high_am"
+ },
+ "Q370": {
+  "answer": "A",
+  "key": "yok",
+  "cite": "Madde 12(2)(a), 12(7)(b)",
+  "sub": "merci_yesil"
+ },
+ "Q110": {
+  "answer": "B",
+  "key": "hayir",
+  "cite": "Madde 11(2)",
+  "sub": "tescil_bvlos_near"
+ },
+ "Q020": {
+  "answer": "A",
+  "key": "gerekmez",
+  "cite": "Madde 12(7)(a)",
+  "sub": "izin_toy_diger"
+ },
+ "Q057": {
+  "answer": "D",
+  "key": "sinif3",
+  "cite": "Madde 15(6); lisans: kargo/taşıma (Madde 15(2)(c))",
+  "sub": "cargo"
+ },
+ "Q150": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "kargo/taşıma (Madde 15(2)(c)); tehlikeli madde taşımacılığı (Madde 6(2), 15(2)(c))",
+  "sub": "dangerous"
+ },
+ "Q197": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "yn_am_sub250"
+ },
+ "Q255": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(7)(c), 15(2)(c)",
+  "sub": "izin_high_tic_yesil"
+ },
+ "Q137": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(3), 12(7)(b)(c)",
+  "sub": "izin_am_diger"
+ },
+ "Q277": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))",
+  "sub": "high_tic"
+ },
+ "Q349": {
+  "answer": "A",
+  "key": "gerekmez",
+  "cite": "Madde 12(2)(a), 12(7)(b)",
+  "sub": "izin_am_yesil"
+ },
+ "Q138": {
+  "answer": "B",
+  "key": "mulki_idare_amiri",
+  "cite": "Madde 12(3)",
+  "sub": "merci_diger"
+ },
+ "Q141": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(c), 12(7)(b)(c)",
+  "sub": "izin_tic_turuncu_coklu"
+ },
+ "Q332": {
+  "answer": "A",
+  "key": 10,
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "mcq_am_sub250"
+ },
+ "Q030": {
+  "answer": "B",
+  "key": "P0",
+  "cite": "amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am_sub500"
+ },
+ "Q154": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 7(5)",
+  "sub": "tescil_ai"
+ },
+ "Q127": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(b), 12(7)(b)(c)",
+  "sub": "izin_tic_kirmizi"
+ },
+ "Q042": {
+  "answer": "A",
+  "key": "gerekmez",
+  "cite": "Madde 12(2)(a), 12(7)(b)",
+  "sub": "izin_tic_yesil"
+ },
+ "Q296": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b))",
+  "sub": "yn_tic_m2"
+ },
+ "Q187": {
+  "answer": "A",
+  "key": "gerekmez",
+  "cite": "Madde 12(7)(a)",
+  "sub": "izin_toy_yesil"
+ },
+ "Q353": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "yn_am_sub500"
+ },
+ "Q346": {
+  "answer": "A",
+  "key": "evet",
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "yn_am_h120"
+ },
+ "Q029": {
+  "answer": "A",
+  "key": 10,
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "mcq_am"
+ },
+ "Q011": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "BVLOS (Madde 6(2), 15(2)(c))",
+  "sub": "bvlos_tic"
+ },
+ "Q024": {
+  "answer": "A",
+  "key": 10,
+  "cite": "Madde 17(1); lisans: amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "mcq_am_m1"
+ },
+ "Q264": {
+  "answer": "D",
+  "key": "sinif3",
+  "cite": "Madde 15(6); lisans: 120 m üzeri: P0/P1 zarfı azami 120 m (Madde 15(2)(a)(b))",
+  "sub": "high_am"
+ },
+ "Q299": {
+  "answer": "C",
+  "key": "yapilamaz",
+  "cite": "Madde 12(7)(a)",
+  "sub": "izin_toy_kirmizi"
+ },
+ "Q243": {
+  "answer": "D",
+  "key": 18,
+  "cite": "Madde 17(2); lisans: ticari VLOS (Madde 6(2), 15(2)(b)); uygun donanımla gece operasyonu P1 kapsamında (Madde 15(2)(b))",
+  "sub": "mcq_night"
+ },
+ "Q152": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(b), 12(7)(b)(c)",
+  "sub": "izin_bvlos_tic_kirmizi"
+ },
+ "Q178": {
+  "answer": "A",
+  "key": "NONE",
+  "cite": "Basit İHA: lisans aranmaz (Madde 15(1), 8(2))",
+  "sub": "toy"
+ },
+ "Q292": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(3), 12(7)(b)(c)",
+  "sub": "izin_tic_diger"
+ },
+ "Q382": {
+  "answer": "C",
+  "key": "yapilamaz",
+  "cite": "Madde 12(2)(c), 21(3)",
+  "sub": "izin_tic_turuncu_cokluyok"
+ },
+ "Q136": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(2)(c), 12(7)(b)(c)",
+  "sub": "izin_bvlos_tic_turuncu_coklu"
+ },
+ "Q335": {
+  "answer": "D",
+  "key": "P2",
+  "cite": "BVLOS (Madde 6(2), 15(2)(c)); 3.000 m üzeri yatay uzaklık: P0/P1 zarfı dışında (Madde 15(2)(a)(b))",
+  "sub": "bvlos_am"
+ },
+ "Q344": {
+  "answer": "B",
+  "key": "izin",
+  "cite": "Madde 12(3), 12(7)(b)(c)",
+  "sub": "izin_tic_diger"
+ },
+ "Q325": {
+  "answer": "B",
+  "key": "P0",
+  "cite": "amatör VLOS gündüz, azami 120 m / 3.000 m (Madde 6(2), 15(2)(a))",
+  "sub": "am"
+ },
+ "Q049": {
+  "answer": "C",
+  "key": "yapilamaz",
+  "cite": "Madde 12(2)(c), 21(3)",
+  "sub": "izin_bvlos_tic_turuncu_cokluyok"
+ }
+}

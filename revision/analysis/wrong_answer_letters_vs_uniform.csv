@@ -1,0 +1,8 @@
+m,condition,n_err,obs_B,exp_B,obs_D_or_E,exp_D_or_E
+T-Gemma,closed_book,253,84,57.3,15,52.9
+gemma4,closed_book,145,50,38.6,22,31.2
+gemma4,full_text,2,1,0.6,0,0.2
+gpt-oss,closed_book,182,60,45.2,23,41.7
+gpt-oss,full_text,32,19,9.4,0,8.0
+qwen3.6,closed_book,172,48,42.4,28,38.2
+qwen3.6,full_text,19,9,5.1,0,2.1

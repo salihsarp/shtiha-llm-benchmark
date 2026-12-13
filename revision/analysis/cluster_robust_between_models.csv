@@ -1,0 +1,13 @@
+pair,condition,measure,diff_pp,cluster_lo,cluster_hi
+gemma4 - qwen3.6,closed_book,correct,6.25,0.499,12.073
+gemma4 - qwen3.6,closed_book,permissive,-0.75,-5.729,4.045
+gemma4 - qwen3.6,full_text,correct,3.25,0.0,7.018
+gemma4 - qwen3.6,full_text,permissive,-3.75,-7.084,-1.211
+gemma4 - gpt-oss,closed_book,correct,9.0,1.028,17.08
+gemma4 - gpt-oss,closed_book,permissive,-6.5,-13.299,0.473
+gemma4 - gpt-oss,full_text,correct,6.75,2.933,10.87
+gemma4 - gpt-oss,full_text,permissive,-6.5,-10.198,-3.341
+qwen3.6 - gpt-oss,closed_book,correct,2.75,-4.38,10.07
+qwen3.6 - gpt-oss,closed_book,permissive,-5.75,-11.29,-0.244
+qwen3.6 - gpt-oss,full_text,correct,3.5,-0.743,7.692
+qwen3.6 - gpt-oss,full_text,permissive,-2.75,-6.65,1.166

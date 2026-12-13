@@ -1,0 +1,8 @@
+m,condition,A,B,C,D,E
+T-Gemma,closed_book,34.75,34.5,24.0,6.5,0.25
+gemma4,closed_book,23.12,37.19,21.36,18.09,0.25
+gemma4,full_text,22.73,39.65,16.67,20.71,0.25
+gpt-oss,closed_book,23.56,37.84,26.32,12.03,0.25
+gpt-oss,full_text,24.31,42.61,14.29,18.55,0.25
+qwen3.6,closed_book,21.75,33.5,24.75,19.0,1.0
+qwen3.6,full_text,24.0,40.5,17.5,17.75,0.25
