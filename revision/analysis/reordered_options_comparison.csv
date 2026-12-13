@@ -1,0 +1,8 @@
+model,condition,n,acc_orig,acc_shuf,perm_orig,perm_shuf,same_option_pct,acc_only_orig,acc_only_shuf,acc_mcnemar_p,perm_only_orig,perm_only_shuf,perm_mcnemar_p,unparsed_shuf
+T-Gemma,closed_book,400,36.75,43.75,47.5,37.0,53.0,48,76,0.015,76,34,0.0001,0
+gemma4,closed_book,400,63.25,64.25,20.5,19.75,75.0,37,41,0.7343,25,22,0.7709,1
+gemma4,full_text,400,98.5,99.75,0.5,0.0,98.25,1,6,0.125,2,0,0.5,1
+gpt-oss,closed_book,400,54.25,51.5,27.0,26.0,56.25,69,58,0.375,47,43,0.752,1
+gpt-oss,full_text,400,91.75,93.0,7.0,5.25,89.5,17,22,0.5224,19,12,0.281,0
+qwen3.6,closed_book,400,57.0,57.5,21.25,21.0,64.75,56,58,0.9254,38,37,1.0,0
+qwen3.6,full_text,400,95.25,94.5,4.25,3.75,96.25,9,6,0.6072,5,3,0.7266,0
